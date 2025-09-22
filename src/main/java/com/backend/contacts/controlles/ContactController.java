@@ -55,7 +55,7 @@ public class ContactController {
     }
 
     @DeleteMapping("{id}")
-    public ResponseEntity<Void> delete(long id) {
+    public ResponseEntity<Void> delete(@PathVariable long id) {
         service.delete(id);
         return ResponseEntity.noContent().build();
     }
